@@ -227,6 +227,53 @@
     .why-grid{grid-template-columns:1fr 1fr;}
     .section{padding:56px 20px;}
   }
+
+/* S.A. Dairies homepage polish */
+:root{--line:#eadac4;--brown:#584331}
+body{background:#fffaf2}
+header{background:rgba(255,250,242,.94);box-shadow:0 4px 22px rgba(45,30,13,.06)}
+.topbar{min-height:72px;gap:12px}
+.brand{min-width:0}
+.brand img{flex:none}
+.brand-name{line-height:1.65}
+.call-btn,.btn-primary,.btn-ghost,.order-btn,.modal-actions .btn-close{border-radius:12px;min-height:44px}
+.btn-primary{background:linear-gradient(110deg,#a73b09,#b54507)}
+.hero{gap:clamp(26px,4vw,64px);padding-block:clamp(32px,5vw,72px) clamp(48px,6vw,88px)}
+.hero h1{font-size:clamp(2rem,4.5vw,3.55rem);line-height:1.65}
+.hero p.sub{line-height:2.1}
+.hero-figure{background:radial-gradient(ellipse at top,#fffdf9 48%,#fbefdd 100%);border-radius:24px;box-shadow:0 20px 52px rgba(103,57,14,.12)}
+.strip{background:#fff4e4}
+.strip-inner{row-gap:6px}
+.section,.hero,footer{scroll-margin-top:84px}
+.section-head h2::after{content:"";display:block;width:48px;height:3px;background:#c15a18;border-radius:99px;margin-top:12px}
+.products{gap:clamp(14px,2vw,24px)}
+.card{border-radius:18px;background:#fffefb;box-shadow:0 9px 28px rgba(94,58,22,.08)}
+.card-top{border-bottom-style:solid}
+.card-tag{border-radius:99px;background:#ecf2e8;color:#365335}
+.card-bottom{gap:10px;flex-wrap:wrap;background:#fff4e5}
+.price{font-size:clamp(1.24rem,2vw,1.65rem);color:#a23b0a;white-space:nowrap}
+.order-btn{padding-inline:16px}
+.why{background:linear-gradient(125deg,#211b16,#312417)}
+.modal{border-radius:20px}
+.foot-links{flex-wrap:wrap}
+.wa-float{background:#146944;border:1px solid #fff8}
+:where(a,button,input,select):focus-visible{outline:3px solid #aa410b;outline-offset:3px}
+.why :focus-visible{outline-color:#ffc857}
+@media(min-width:650px) and (max-width:880px){.products{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){
+ .topbar{padding:10px 14px;min-height:64px}.brand img{height:36px}.brand-name{font-size:16px}
+ .call-btn{padding:7px 10px;font-size:14px;flex:none}
+ .hero{padding:32px 16px 42px}.hero-figure{order:0;padding:18px;border-radius:18px}
+ .hero p.sub{font-size:17px;margin-top:12px}.hero-ctas{margin-top:20px;gap:10px}
+ .hero-ctas a{padding:10px 14px;font-size:15px;min-height:44px}
+ .section{padding-inline:16px}.section-head{margin-bottom:26px}.section-head h2{font-size:30px}
+ .card-top,.card-mid,.card-bottom{padding-inline:18px}
+ .why-grid{gap:14px}.why-item h4{font-size:18px}
+ .footer-inner{padding:30px 16px 80px}.wa-float{left:14px;bottom:14px;width:50px;height:50px}
+}
+@media(max-width:360px){.why-grid{grid-template-columns:1fr}.brand-name span{font-size:10px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
 </style>
 </head>
 <body>
